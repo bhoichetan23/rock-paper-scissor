@@ -26,7 +26,7 @@ let picked = document.querySelectorAll(".picked");
 const computerScore = document.getElementById("computer-score");
 const userScore = document.getElementById("user-score");
 
-// =============| SCORE |======================
+// =========| SCORE |=========
 
 let score = {
   user: 0,
@@ -41,7 +41,7 @@ if (localStorage.getItem("score")) {
 userScore.innerHTML = score.user;
 computerScore.innerHTML = score.computer;
 
-// -------------------- RESULT ------------------------------
+// ---------- RESULT -----------
 
 const result = {
   WIN: "YOU WIN",
@@ -49,7 +49,7 @@ const result = {
   TIEUP: "TIE UP",
 };
 
-// ===================| EVENT LISTENERS |====================
+//=========| EVENT LISTENERS |===========
 
 rulesBtn.forEach((element) => {
   element.addEventListener("click", () => {
@@ -71,7 +71,7 @@ playAgainBtn.addEventListener("click", playAgain);
 
 replayBtn.addEventListener("click", playAgain);
 
-// ==============| FUNCTIONS |======================
+// ==========| FUNCTIONS |==========
 
 function playAgain() {
   playBoard.style.display = "grid";
@@ -115,7 +115,7 @@ function setStyles() {
   }
 }
 
-// ===============| GAME START |==================
+// =========| GAME START |=============
 
 const startGame = (userPicked) => {
   let pcPicked = computerPicked();
@@ -177,7 +177,7 @@ const startGame = (userPicked) => {
   localStorage.setItem("score", JSON.stringify(score));
 };
 
-// =================| GAME END |=============
+// =============| GAME END |==============
 
 // Winner Focus Boxes
 
